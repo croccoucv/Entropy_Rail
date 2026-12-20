@@ -1,0 +1,167 @@
+original_code,original_name,gtfs_stop_id,consolidated_station_id,consolidated_station_name,stop_lat,stop_lon,codes_in_station,merge_rule,verification
+AG01,Sentul Timur,AG1,18,Sentul Timur,3.185897,101.695217,1,single code,not applicable
+AG02,Sentul,AG2,17,Sentul,3.178484,101.695542,1,single code,not applicable
+AG03,Titiwangsa,AG3,16,Titiwangsa,3.173497,101.695367,3,same station name (max distance 102 m),automatic (name match)
+AG04,PWTC,AG4,15,PWTC,3.166333,101.693586,1,single code,not applicable
+AG05,Sultan Ismail,AG5,14,Sultan Ismail,3.161245,101.694109,1,single code,not applicable
+AG06,Bandaraya,AG6,13,Bandaraya,3.155567,101.694485,1,single code,not applicable
+AG07,Masjid Jamek,AG7,12,Masjid Jamek,3.14927,101.696377,2,same station name (max distance 69 m),automatic (name match)
+AG08,Plaza Rakyat,AG8,11,Plaza Rakyat,3.144049,101.702105,2,"different names, stops within 250 m (max 231 m)",automatic (proximity); to be checked
+AG09,Hang Tuah,AG9,10,Hang Tuah,3.140012,101.705984,2,same station name (max distance 56 m),automatic (name match)
+AG10,Pudu,AG10,9,Pudu,3.134879,101.711957,1,single code,not applicable
+AG11,Chan Sow Lin,AG11,8,Chan Sow Lin,3.128105,101.715637,2,same station name (max distance 115 m),automatic (name match)
+AG12,Miharja,AG12,7,Miharja,3.120973,101.717922,1,single code,not applicable
+AG13,Maluri,AG13,6,Maluri,3.12329,101.727283,2,same station name (max distance 69 m),automatic (name match)
+AG14,Pandan Jaya,AG14,5,Pandan Jaya,3.130141,101.739122,1,single code,not applicable
+AG15,Pandan Indah,AG15,4,Pandan Indah,3.134581,101.746509,1,single code,not applicable
+AG16,Cempaka,AG16,3,Cempaka,3.138324,101.752979,1,single code,not applicable
+AG17,Cahaya,AG17,2,Cahaya,3.140575,101.756677,1,single code,not applicable
+AG18,Ampang,AG18,1,Ampang,3.150318,101.760049,1,single code,not applicable
+KG04,Kwasa Damansara,KG04,72,Kwasa Damansara,3.176146,101.572052,1,single code,not applicable
+KG05,Kwasa Sentral,KG05,73,Kwasa Sentral,3.170112,101.564651,1,single code,not applicable
+KG06,Kota Damansara,KG06,74,Kota Damansara,3.150134,101.57869,1,single code,not applicable
+KG07,Surian,KG07,75,Surian,3.14948,101.593925,1,single code,not applicable
+KG08,Mutiara Damansara,KG08,76,Mutiara Damansara,3.155301,101.609077,1,single code,not applicable
+KG09,Bandar Utama,KG09,77,Bandar Utama,3.14671,101.618599,2,same station name (max distance 221 m),automatic (name match)
+KG10,TTDI,KG10,78,TTDI,3.13613,101.630539,1,single code,not applicable
+KG12,Phileo Damansara,KG12,79,Phileo Damansara,3.129864,101.642471,1,single code,not applicable
+KG13,Pusat Bandar Damansara,KG13,80,Pusat Bandar Damansara,3.143444,101.662857,1,single code,not applicable
+KG14,Semantan,KG14,81,Semantan,3.150977,101.665497,1,single code,not applicable
+KG15,Muzium Negara,KG15,82,Muzium Negara,3.137317,101.687336,1,single code,not applicable
+KG16,Pasar Seni,KG16,42,Pasar Seni,3.142293265,101.6955642,2,same station name (max distance 33 m),automatic (name match)
+KG17,Merdeka,KG17,11,Plaza Rakyat,3.141969,101.70205,2,"different names, stops within 250 m (max 231 m)",automatic (proximity); to be checked
+KG18,Bukit Bintang,KG18A,83,Bukit Bintang,3.146503,101.710947,2,same station name (max distance 81 m),automatic (name match)
+KG20,Tun Razak Exchange,KG20,84,Tun Razak Exchange,3.142403,101.720156,1,single code,not applicable
+KG21,Cochrane,KG21,85,Cochrane,3.132829,101.722962,1,single code,not applicable
+KG22,Maluri,KG22,6,Maluri,3.123623,101.727809,2,same station name (max distance 69 m),automatic (name match)
+KG23,Taman Pertama,KG23,86,Taman Pertama,3.112547,101.729371,1,single code,not applicable
+KG24,Taman Midah,KG24,87,Taman Midah,3.104505,101.732186,1,single code,not applicable
+KG25,Taman Mutiara,KG25,88,Taman Mutiara,3.090989,101.740453,1,single code,not applicable
+KG26,Taman Connaught,KG26,89,Taman Connaught,3.079172,101.74522,1,single code,not applicable
+KG27,Taman Suntex,KG27,90,Taman Suntex,3.071578,101.763552,1,single code,not applicable
+KG28,Sri Raya,KG28,91,Sri Raya,3.062273,101.772899,1,single code,not applicable
+KG29,Bandar Tun Hussien Onn,KG29,92,Bandar Tun Hussien Onn,3.048223,101.775109,1,single code,not applicable
+KG30,Batu 11 Cheras,KG30,93,Batu 11 Cheras,3.041339,101.773383,1,single code,not applicable
+KG31,Bukit Dukung,KG31,94,Bukit Dukung,3.026413,101.771072,1,single code,not applicable
+KG33,Sungai Jernih,KG33,95,Sungai Jernih,3.000948,101.783857,1,single code,not applicable
+KG34,Stadium Kajang,KG34,96,Stadium Kajang,2.994514,101.786338,1,single code,not applicable
+KG35,Kajang,KG35,97,Kajang,2.982778,101.790278,1,single code,not applicable
+KJ01,Gombak,KJ1,54,Gombak,3.231793,101.724427,1,single code,not applicable
+KJ02,Taman Melati,KJ2,53,Taman Melati,3.219558,101.72197,1,single code,not applicable
+KJ03,Wangsa Maju,KJ3,52,Wangsa Maju,3.205751,101.731796,1,single code,not applicable
+KJ04,Sri Rampai,KJ4,51,Sri Rampai,3.199176,101.73747,1,single code,not applicable
+KJ05,Setiawangsa,KJ5,50,Setiawangsa,3.17576,101.73584,1,single code,not applicable
+KJ06,Jelatek,KJ6,49,Jelatek,3.167204,101.735344,1,single code,not applicable
+KJ07,Dato' Keramat,KJ7,48,Dato' Keramat,3.16509,101.73184,1,single code,not applicable
+KJ08,Damai,KJ8,47,Damai,3.164406,101.724489,1,single code,not applicable
+KJ09,Ampang Park,KJ9,46,Ampang Park,3.159894,101.719017,2,same station name (max distance 294 m),automatic (name match)
+KJ10,KLCC,KJ10,45,KLCC,3.158935,101.713287,1,single code,not applicable
+KJ11,Kampung Baru,KJ11,44,Kampung Baru,3.161386,101.706608,1,single code,not applicable
+KJ12,Dang Wangi,KJ12,43,Dang Wangi,3.156942,101.701975,1,single code,not applicable
+KJ13,Masjid Jamek,KJ13,12,Masjid Jamek,3.149714,101.696815,2,same station name (max distance 69 m),automatic (name match)
+KJ14,Pasar Seni,KJ14,42,Pasar Seni,3.142439,101.69531,2,same station name (max distance 33 m),automatic (name match)
+KJ15,KL Sentral,KJ15,41,KL Sentral,3.13442,101.68625,2,same station name (max distance 246 m),automatic (name match)
+KJ16,Bank Rakyat Bangsar,KJ16,40,Bank Rakyat Bangsar,3.127588,101.679062,1,single code,not applicable
+KJ17,Abdullah Hukum,KJ17,39,Abdullah Hukum,3.118735,101.672897,1,single code,not applicable
+KJ18,Kerinchi,KJ18,38,Kerinchi,3.115506,101.668572,1,single code,not applicable
+KJ19,Universiti,KJ19,37,Universiti,3.114616,101.661639,1,single code,not applicable
+KJ20,Taman Jaya,KJ20,36,Taman Jaya,3.104086,101.645248,1,single code,not applicable
+KJ21,Asia Jaya,KJ21,35,Asia Jaya,3.104343,101.637695,1,single code,not applicable
+KJ22,Taman Paramount,KJ22,34,Taman Paramount,3.104716,101.623192,1,single code,not applicable
+KJ23,Taman Bahagia,KJ23,33,Taman Bahagia,3.11079,101.612856,1,single code,not applicable
+KJ24,Kelana Jaya,KJ24,32,Kelana Jaya,3.112497,101.6043,1,single code,not applicable
+KJ25,Lembah Subang,KJ25,31,Lembah Subang,3.112094,101.591034,1,single code,not applicable
+KJ26,Ara Damansara,KJ26,30,Ara Damansara,3.108643,101.586372,1,single code,not applicable
+KJ27,Cgc Glenmarie,KJ27,29,Cgc Glenmarie,3.094732,101.590622,2,"different names, stops within 250 m (max 231 m)",checked against operator network map
+KJ28,Subang Jaya,KJ28,28,Subang Jaya,3.08466,101.588127,1,single code,not applicable
+KJ29,SS 15,KJ29,27,SS 15,3.075972,101.585983,1,single code,not applicable
+KJ30,SS 18,KJ30,26,SS 18,3.067182,101.585945,1,single code,not applicable
+KJ31,USJ 7,KJ31,25,USJ 7,3.054956,101.592194,1,single code,not applicable
+KJ32,Taipan,KJ32,24,Taipan,3.04815,101.590233,1,single code,not applicable
+KJ33,Wawasan,KJ33,23,Wawasan,3.035062,101.588348,1,single code,not applicable
+KJ34,USJ 21,KJ34,22,USJ 21,3.029881,101.581711,1,single code,not applicable
+KJ35,Alam Megah,KJ35,21,Alam Megah,3.023151,101.572029,1,single code,not applicable
+KJ36,Subang Alam,KJ36,20,Subang Alam,3.009421,101.572281,1,single code,not applicable
+MR01,KL Sentral,MR1,41,KL Sentral,3.132852,101.687817,2,same station name (max distance 246 m),automatic (name match)
+MR02,Tun Sambanthan,MR2,128,Tun Sambanthan,3.13132,101.69085,1,single code,not applicable
+MR03,Maharajalela,MR3,129,Maharajalela,3.138743,101.699268,1,single code,not applicable
+MR04,Hang Tuah,MR4,10,Hang Tuah,3.140511,101.706029,2,same station name (max distance 56 m),automatic (name match)
+MR05,Imbi,MR5,130,Imbi,3.14283,101.70945,1,single code,not applicable
+MR06,Bukit Bintang,MR6,83,Bukit Bintang,3.146022,101.7115,2,same station name (max distance 81 m),automatic (name match)
+MR07,Raja Chulan,MR7,131,Raja Chulan,3.150878,101.710432,1,single code,not applicable
+MR08,Bukit Nanas,MR8,132,Bukit Nanas,3.156214,101.704809,1,single code,not applicable
+MR09,Medan Tuanku,MR9,133,Medan Tuanku,3.15935,101.69888,1,single code,not applicable
+MR10,Chow Kit,MR10,134,Chow Kit,3.167358,101.698379,1,single code,not applicable
+MR11,Titiwangsa,MR11,16,Titiwangsa,3.173192,101.696022,3,same station name (max distance 102 m),automatic (name match)
+PYL03,Kampung Selamat,PY03,98,Kampung Selamat,3.197266,101.578499,1,single code,not applicable
+PYL04,Sungai Buloh,PY04,99,Sungai Buloh,3.206429,101.581779,1,single code,not applicable
+PYL05,Damansara Damai,PY05,100,Damansara Damai,3.199892,101.592623,1,single code,not applicable
+PYL06,Sri Damansara Barat,PY06,101,Sri Damansara Barat,3.198197,101.608302,1,single code,not applicable
+PYL07,Sri Damansara Sentral,PY07,102,Sri Damansara Sentral,3.198815,101.621396,1,single code,not applicable
+PYL08,Sri Damansara Timur,PY08,103,Sri Damansara Timur,3.207832,101.628716,1,single code,not applicable
+PYL09,Metro Prima,PY09,104,Metro Prima,3.214438,101.639402,1,single code,not applicable
+PYL10,Kepong Baru,PY10,105,Kepong Baru,3.211663,101.648193,1,single code,not applicable
+PYL11,Jinjang,PY11,106,Jinjang,3.209544,101.655829,1,single code,not applicable
+PYL12,Sri Delima,PY12,107,Sri Delima,3.207108,101.665749,1,single code,not applicable
+PYL13,Kampung Batu,PY13,108,Kampung Batu,3.205521,101.675473,1,single code,not applicable
+PYL14,Kentomen,PY14,109,Kentomen,3.19563,101.6797,1,single code,not applicable
+PYL15,Jalan Ipoh,PY15,110,Jalan Ipoh,3.189319,101.681145,1,single code,not applicable
+PYL16,Sentul Barat,PY16,111,Sentul Barat,3.179369,101.684742,1,single code,not applicable
+PYL17,Titiwangsa,PY17,16,Titiwangsa,3.17408,101.69581,3,same station name (max distance 102 m),automatic (name match)
+PYL18,Hospital Kuala Lumpur,PY18,112,Hospital Kuala Lumpur,3.17405,101.70239,1,single code,not applicable
+PYL19,Raja Uda,PY19,113,Raja Uda,3.16794,101.71017,1,single code,not applicable
+PYL20,Ampang Park,PY20,46,Ampang Park,3.16225,101.71781,2,same station name (max distance 294 m),automatic (name match)
+PYL21,Persiaran KLCC,PY21,114,Persiaran KLCC,3.15712,101.71834,1,single code,not applicable
+PYL22,Conlay,PY22,115,Conlay,3.15145,101.71801,1,single code,not applicable
+PYL24,Chan Sow Lin,PY24,8,Chan Sow Lin,3.12839,101.71663,2,same station name (max distance 115 m),automatic (name match)
+PYL27,Kuchai,PY27,116,Kuchai,3.089546,101.694124,1,single code,not applicable
+PYL28,Taman Naga Emas,PY28,117,Taman Naga Emas,3.077688,101.699867,1,single code,not applicable
+PYL29,Sungai Besi,PY29,67,Sungai Besi,3.063737,101.7084,2,same station name (max distance 39 m),automatic (name match)
+PYL31,Serdang Raya Utara,PY31,118,Serdang Raya Utara,3.041674,101.704928,1,single code,not applicable
+PYL32,Serdang Raya Selatan,PY32,119,Serdang Raya Selatan,3.028463,101.707514,1,single code,not applicable
+PYL33,Serdang Jaya,PY33,120,Serdang Jaya,3.0216,101.709,1,single code,not applicable
+PYL34,UPM,PY34,121,UPM,3.008489,101.705396,1,single code,not applicable
+PYL36,Taman Equine,PY36,122,Taman Equine,2.98942,101.67244,1,single code,not applicable
+PYL37,Putra Permai,PY37,123,Putra Permai,2.98339,101.66099,1,single code,not applicable
+PYL38,16 Sierra,PY38,124,16 Sierra,2.964974,101.654812,1,single code,not applicable
+PYL39,Cyberjaya Utara,PY39,125,Cyberjaya Utara,2.95,101.6573,1,single code,not applicable
+PYL40,Cyberjaya City Centre,PY40,126,Cyberjaya City Centre,2.9384,101.6659,1,single code,not applicable
+PYL41,Putrajaya Sentral,PY41,127,Putrajaya Sentral,2.9313,101.6715,1,single code,not applicable
+SA01,Bandar Utama,SA1,77,Bandar Utama,3.144722,101.618611,2,same station name (max distance 221 m),automatic (name match)
+SA02,Kayu Ara,SA2,135,Kayu Ara,3.134722,101.616667,1,single code,not applicable
+SA03,Bandar Utama 11,SA3,136,Bandar Utama 11,3.133333,101.604444,1,single code,not applicable
+SA05,Damansara Idaman,SA5,137,Damansara Idaman,3.122778,101.594167,1,single code,not applicable
+SA06,Subang,SA6,138,Subang,3.106111,101.591111,1,single code,not applicable
+SA07,Glenmarie 2,SA7,29,Cgc Glenmarie,3.095278,101.588611,2,"different names, stops within 250 m (max 231 m)",checked against operator network map
+SA09,Kerjaya,SA9,139,Kerjaya,3.082222,101.561944,1,single code,not applicable
+SA10,Stadium Shah Alam,SA10,140,Stadium Shah Alam,3.079722,101.548889,1,single code,not applicable
+SA12,Dato' Menteri - SA Sentral,SA12,141,Dato' Menteri - SA Sentral,3.069722,101.521111,1,single code,not applicable
+SA14,UiTM Shah Alam,SA14,142,UiTM Shah Alam,3.0625,101.501111,1,single code,not applicable
+SA15,Seksyen 7,SA15,143,Seksyen 7,3.067222,101.486667,1,single code,not applicable
+SA17,Bandar Baru Klang,SA17,144,Bandar Baru Klang,3.0625,101.465556,1,single code,not applicable
+SA18,Pasar Klang,SA18,145,Pasar Klang,3.067778,101.450833,1,single code,not applicable
+SA19,Jalan Meru,SA19,146,Jalan Meru,3.058889,101.451944,1,single code,not applicable
+SA20,Jambatan Kota,SA20,147,Jambatan Kota,3.047222,101.4475,1,single code,not applicable
+SA21,Taman Selatan,SA21,148,Taman Selatan,3.026667,101.442222,1,single code,not applicable
+SA22,Seri Andalas,SA22,149,Seri Andalas,3.015833,101.440556,1,single code,not applicable
+SA23,Klang Jaya,SA23,150,Klang Jaya,3.005278,101.441667,1,single code,not applicable
+SA24,Bandar Bukit Tinggi,SA24,151,Bandar Bukit Tinggi,2.993056,101.445833,1,single code,not applicable
+SA26,Johan Setia,SA26,152,Johan Setia,2.976111,101.459167,1,single code,not applicable
+SP12,Cheras,SP12,71,Cheras,3.112609,101.714178,1,single code,not applicable
+SP13,Salak Selatan,SP13,70,Salak Selatan,3.102201,101.706179,1,single code,not applicable
+SP14,Bandar Tun Razak,SP14,69,Bandar Tun Razak,3.089576,101.712466,1,single code,not applicable
+SP15,Bandar Tasik Selatan,SP15,68,Bandar Tasik Selatan,3.076058,101.711107,1,single code,not applicable
+SP16,Sungai Besi,SP16,67,Sungai Besi,3.063842,101.708062,2,same station name (max distance 39 m),automatic (name match)
+SP17,Bukit Jalil,SP17,66,Bukit Jalil,3.058196,101.692125,1,single code,not applicable
+SP18,Sri Petaling,SP18,65,Sri Petaling,3.061445,101.687074,1,single code,not applicable
+SP19,Awan Besar,SP19,64,Awan Besar,3.062131,101.670555,1,single code,not applicable
+SP20,Muhibbah,SP20,63,Muhibbah,3.062229,101.662552,1,single code,not applicable
+SP21,Alam Sutera,SP21,62,Alam Sutera,3.0547,101.656468,1,single code,not applicable
+SP22,Kinrara,SP22,61,Kinrara,3.050506,101.644294,1,single code,not applicable
+SP24,IOI Puchong Jaya,SP24,60,IOI Puchong Jaya,3.048101,101.62095,1,single code,not applicable
+SP25,Pusat Bandar Puchong,SP25,59,Pusat Bandar Puchong,3.033194,101.616057,1,single code,not applicable
+SP26,Taman Perindustrian Puchong,SP26,58,Taman Perindustrian Puchong,3.022814,101.613514,1,single code,not applicable
+SP27,Bandar Puteri,SP27,57,Bandar Puteri,3.017111,101.612855,1,single code,not applicable
+SP28,Puchong Perdana,SP28,56,Puchong Perdana,3.007913,101.605021,1,single code,not applicable
+SP29,Puchong Prima,SP29,55,Puchong Prima,2.999808,101.596692,1,single code,not applicable
+SP31,Putra Heights,SP31,19,Putra Heights,2.996016,101.575521,1,single code,not applicable
